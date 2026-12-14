@@ -1,0 +1,7 @@
+tensorflow
+numpy
+matplotlib
+pandas
+scikit-learn
+keras_tuner
+keras-nightly
